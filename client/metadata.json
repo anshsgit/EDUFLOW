@@ -1,0 +1,8 @@
+{
+  "name": "EDUFLOW LMS",
+  "description": "A comprehensive learning management system for students and instructors featuring course creation, enrollment, and progress tracking with a clean, light aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
